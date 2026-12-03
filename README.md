@@ -126,3 +126,7 @@ This creates `dist\Stakeholder Simulator Setup 1.0.0.exe`. Windows may say **"Wi
 | An AI test takes several minutes | Normal: up to three rounds of design and review. Larger models need fewer rounds |
 | A stakeholder breaks character | Small models sometimes do. Try again, or switch to a larger model |
 | `npm` is not recognized | Install Node.js, then close and reopen PowerShell |
+
+## License
+
+[MIT](LICENSE) © 2026 Harshit Shroff
