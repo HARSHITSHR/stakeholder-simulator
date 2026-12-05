@@ -6,7 +6,7 @@ Negotiate in chat with AI stakeholders who each have their own goals, a hidden c
 
 It runs free and offline on your own computer through [Ollama](https://ollama.com). No API key, no cost, and nothing you type leaves your machine.
 
-Built by Harshit Shroff as a product management portfolio project.
+Built by Harshit Shroff as a product management portfolio project. Read the case study and see my other work on [my portfolio](https://harshitshr.github.io/portfolio/).
 
 ## Three ways to play
 
@@ -65,7 +65,7 @@ Hard tests sometimes have four stakeholders, and the winning move is not always 
 
 ### 2. Start the app
 
-1. Unzip this project, for example to `C:\Projects\stakeholder-simulator`.
+1. Get the code: on this GitHub page, click the green **Code** button, then **Download ZIP**. Unzip it, for example to `C:\Projects\stakeholder-simulator`.
 2. Open PowerShell in that folder (in File Explorer, click the address bar, type `powershell` and press Enter).
 3. Run:
 
