@@ -5,7 +5,7 @@
   "description": "Practise difficult stakeholder conversations with AI characters who have hidden goals and real feelings. Runs offline on a local model through Ollama.",
   "main": "main.js",
   "author": "Harshit Shroff",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --win"

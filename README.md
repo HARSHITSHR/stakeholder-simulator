@@ -129,4 +129,6 @@ This creates `dist\Stakeholder Simulator Setup 1.0.0.exe`. Windows may say **"Wi
 
 ## License
 
-[MIT](LICENSE) © 2026 Harshit Shroff
+Copyright (c) 2026 Harshit Shroff. All rights reserved.
+
+The source code is public for viewing only. Using, copying, modifying or distributing this software requires written permission. See [LICENSE](LICENSE). To request a license, contact me on [LinkedIn](https://www.linkedin.com/in/harshit-shroff29/).
